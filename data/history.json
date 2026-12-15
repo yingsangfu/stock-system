@@ -1,143 +1,5 @@
 [
  {
-  "id": "2c3c8833b163b18f",
-  "title": "How a sex scandal at Nvidia is putting pressure on the White House",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "7e15bfd67b8ad4bd",
-  "title": "Pressure grows on Trump's Commerce Secretary Lutnick in fallout from Nvidia scandal",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "9fc03916debde7a1",
-  "title": "Microsoft’s Global Outage and Fixes: What We Know",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "5961aeb21dc404b6",
-  "title": "Asian Americans Share Disappointment and Fear After Jensen Huang Scandal",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "595545945a4fe6f3",
-  "title": "Wall Street Loses a Powerful Dealmaker After Nvidia’s CEO Is Ousted",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "f833d3d1e2219549",
-  "title": "Bessent Faults Commerce Dept. for Failing to Blacklist Megaspeed",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "098168721dcbb751",
-  "title": "Jensen Huang’s Resignation From Nvidia Worries the A.I. Start-Up World",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "634e2829741fa460",
-  "title": "Fewer Fed Meetings Raise Stakes of Warsh’s Communications",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "36748d287ee34b3a",
-  "title": "Deed Theft Is Rising, Along With Property Values",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "838a6e85e77484a7",
-  "title": "A Scorecard for Huang’s Exit From Nvidia",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "b10bf28b46d03169",
-  "title": "Jensen Huang’s Fall Costs Asia an A.I. Ambassador to the U.S.",
-  "core_conclusion": "",
-  "ts": "2026-11-14T02:40:54+08:00"
- },
- {
-  "id": "22d2c8e5fbc27706",
-  "title": "Agencies extend comment period for proposed third-party risk management guidance",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "f6997a0aae77945b",
-  "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "51201e7d55f60c04",
-  "title": "Microsoft 'deeply sorry' for global outage after almost 24 hours of disruption",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "afab4bdec0a140d9",
-  "title": "Trump Administration Delays Enforcement of Medicaid Work Requirement",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "e83dcb96d04d1672",
-  "title": "Wall Street Makes Its Pitch for Anthropic’s I.P.O.",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "0bb452d123582b3b",
-  "title": "Inside Microsoft’s Rush to Get Back Online After a Global Outage",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "8ddb9708c5a36aea",
-  "title": "Why Jensen Huang Was Essential to Nvidia’s Rise",
-  "core_conclusion": "",
-  "ts": "2026-11-14T08:14:58+08:00"
- },
- {
-  "id": "6b09d1b7a959a0db",
-  "title": "A ‘Generational Clash’ Is Fueling Europe’s Protests",
-  "core_conclusion": "",
-  "ts": "2026-11-14T14:54:10+08:00"
- },
- {
-  "id": "b68a6e344d9198c1",
-  "title": "Geopolitics Looms Over Eurovision, but Not Its Asian Edition",
-  "core_conclusion": "",
-  "ts": "2026-11-14T21:59:27+08:00"
- },
- {
-  "id": "30f80b4938197ffc",
-  "title": "5 Big Questions as C.E.O.s Meet in China",
-  "core_conclusion": "",
-  "ts": "2026-11-14T21:59:27+08:00"
- },
- {
-  "id": "d2214d217880a9cf",
-  "title": "This Man Stole $9 Million in Gold Bars on the Upper West Side, Police Say",
-  "core_conclusion": "",
-  "ts": "2026-11-14T21:59:27+08:00"
- },
- {
-  "id": "f245941764870ed1",
-  "title": "He Was China’s Man in Panama. Then He Became a Wanted Man.",
-  "core_conclusion": "",
-  "ts": "2026-11-14T21:59:27+08:00"
- },
- {
   "id": "bcc8c2a2ec600030",
   "title": "Ground Stop Highlights Chronic Vulnerabilities in Air Traffic System",
   "core_conclusion": "",
@@ -4444,5 +4306,149 @@
   "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
   "core_conclusion": "",
   "ts": "2026-12-14T16:41:31+08:00"
+ },
+ {
+  "id": "cc00cce813fd08c3",
+  "title": "US signs trade deals with Vietnam and India at G20",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "efebe44ffea846da",
+  "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "c5470cbe6785d06e",
+  "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "2c7f66833f423935",
+  "title": "Trade wars, real wars and the economics of the G20",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "c1199073b7c2d332",
+  "title": "Will the Nvidia scandal help rival chip makers?",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "3b8a3da1a5005c5c",
+  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "bfd0cf8f35ca2cdb",
+  "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "131f2ed9132aa0b3",
+  "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "b513380943343bbe",
+  "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "b7d698ac3aa9a2b0",
+  "title": "The Internet Is Losing Its Mind Over This Bucket",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "12ce3ff93e23f8c0",
+  "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "d83bb8276e251966",
+  "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "51f10cc7bfd444e0",
+  "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "030102e9424854bc",
+  "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "75299f98018fb949",
+  "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "a859827e5dea2649",
+  "title": "What to Expect From Trump and Xi’s Next Meeting",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "920da270d0b2d71b",
+  "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "16c8fa99ad58a3aa",
+  "title": "How a Tiny Chip Became America’s Biggest Weapon",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "7bcba45d76a91308",
+  "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "72ab932413e9a839",
+  "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "257458db4aa31eba",
+  "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "5e1fb53be0a9bc43",
+  "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "4fb99efc4facc5f7",
+  "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
+ },
+ {
+  "id": "5c87688ce4b75fe0",
+  "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+  "core_conclusion": "",
+  "ts": "2026-12-15T14:19:43+08:00"
  }
 ]
