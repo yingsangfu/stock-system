@@ -1,143 +1,5 @@
 [
  {
-  "id": "d65b769f9f663e9f",
-  "title": "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "51a66add2d7956e0",
-  "title": "Zohran Mamdani on Trump, Wall Street and Wealth Taxes",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "257f80fd821e3213",
-  "title": "Procter & Gamble to Increase Factory Shifts Without Humans to Cut Costs",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "5e5dfd2c385d1a40",
-  "title": "The Case of the Idle Assistants",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "e91fc4d727b814d3",
-  "title": "Looking for the Formula to Stop an Apocalypse",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "4bcc26c8eb849619",
-  "title": "Agriculture Secretary Declares U.S. Cattle Supply Safe as Screwworm Cases Rise",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "a1270019f5825466",
-  "title": "Rather Than Sell Their House, They Became Landlords Instead",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "2c0e76ad9c397db8",
-  "title": "How Six Americans Under 40 Are Saving for Retirement",
-  "core_conclusion": "",
-  "ts": "2026-11-23T00:58:10+08:00"
- },
- {
-  "id": "df105701281a6d19",
-  "title": "Scott Bessent Calls on Nvidia to Provide Answers on Chip Sales to China",
-  "core_conclusion": "",
-  "ts": "2026-11-23T06:23:31+08:00"
- },
- {
-  "id": "42683e03b98a64ab",
-  "title": "‘Hunger Games’ Rebounds With $120 Million Opening for ‘Sunrise on the Reaping’ at Box Office",
-  "core_conclusion": "",
-  "ts": "2026-11-23T06:23:31+08:00"
- },
- {
-  "id": "e6272212e5c01852",
-  "title": "What is going on with Poundland?",
-  "core_conclusion": "",
-  "ts": "2026-11-23T10:59:05+08:00"
- },
- {
-  "id": "7fd2948076691425",
-  "title": "Energy bills will soar - here's how you can ease the pain",
-  "core_conclusion": "",
-  "ts": "2026-11-23T10:59:05+08:00"
- },
- {
-  "id": "bba972b794c684c5",
-  "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-  "core_conclusion": "",
-  "ts": "2026-11-23T10:59:05+08:00"
- },
- {
-  "id": "394611acf3ab3287",
-  "title": "S&P 500 Futures Rise After Tough Week",
-  "core_conclusion": "",
-  "ts": "2026-11-23T10:59:05+08:00"
- },
- {
-  "id": "f4cec2f3772e4503",
-  "title": "Capita shares plunge 70% as boss quits after civil service pensions failure",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "f8f21fe238f9354c",
-  "title": "Catering giant to switch main share listing to US in further blow to UK",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "b04456ebd27ff540",
-  "title": "Pip assessments need 'fundamental overhaul', report to say",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "cbd1b49633ea8a0b",
-  "title": "South East Water reports loss after supply issues",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "b4366f9f02ef76b4",
-  "title": "Grocers Take Losses on Thanksgiving Meal Bundles to Draw Shoppers",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "bb89d656940cc86b",
-  "title": "CVS Health’s Planned Breakup Hasn’t Quieted Antitrust Critics",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "4c83d1fb2263af72",
-  "title": "5 New Mountain Hotels for Your Next Winter Escape",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "3cbfa3ebadbbd812",
-  "title": "In Vietnam, an Electric Vehicle Revolution Without Cars",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
-  "id": "584d46dea5bb2414",
-  "title": "Built to Whisper, E.V.s Look to Mimic the Growl of Gas Engines",
-  "core_conclusion": "",
-  "ts": "2026-11-23T20:14:00+08:00"
- },
- {
   "id": "b573b436eb8d212e",
   "title": "Nvidia reinstates CEO Jensen Huang after affair with alleged spy as Trump says 'I made the deal'",
   "core_conclusion": "",
@@ -4186,5 +4048,77 @@
   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
   "core_conclusion": "",
   "ts": "2026-12-23T16:30:51+08:00"
+ },
+ {
+  "id": "8500aef3a57586b2",
+  "title": "Pet owners given more information on vet costs as reforms kick in",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "4404c82889a5ade7",
+  "title": "Why new US chip controls will be all but impossible to enforce",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "53b0ec34f62ca3b0",
+  "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "f0fea5debda4f01f",
+  "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "7091ca7cb00c05d8",
+  "title": "Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "c5b09ad97dcb24c0",
+  "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "28f98fb95e0640f5",
+  "title": "We Asked 50 C.E.O.s How They Use A.I. The Answers Were Surprising.",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "0c5c765e628eba1c",
+  "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "221a921a47712b1f",
+  "title": "5 Warm Weather Hotels Where You Can Escape the Cold",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "4d3ba6395742e555",
+  "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "518816efbef369bd",
+  "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
+ },
+ {
+  "id": "2929f0862e8f91b7",
+  "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+  "core_conclusion": "",
+  "ts": "2026-12-24T00:23:19+08:00"
  }
 ]
