@@ -1,41 +1,5 @@
 [
  {
-  "id": "ef62691c7291ef54",
-  "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-  "core_conclusion": "",
-  "ts": "2026-11-29T02:05:47+08:00"
- },
- {
-  "id": "52aa4bc1dd514138",
-  "title": "Federal Reserve issues FOMC statement",
-  "core_conclusion": "",
-  "ts": "2026-11-29T07:53:18+08:00"
- },
- {
-  "id": "dbbda79aa0b41200",
-  "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
-  "core_conclusion": "",
-  "ts": "2026-11-29T07:53:18+08:00"
- },
- {
-  "id": "a9b3ba09e383d5d9",
-  "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-  "core_conclusion": "",
-  "ts": "2026-11-29T23:49:29+08:00"
- },
- {
-  "id": "bfe1dcfcfbc9ab3b",
-  "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-  "core_conclusion": "",
-  "ts": "2026-11-29T23:49:29+08:00"
- },
- {
-  "id": "9236bae7c6e78947",
-  "title": "Cars Keep Getting Bigger. The ‘Carspreading’ Campaign Wants to Change That.",
-  "core_conclusion": "",
-  "ts": "2026-11-29T23:49:29+08:00"
- },
- {
   "id": "68f0aa71d1a1e04b",
   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
   "core_conclusion": "",
@@ -3736,5 +3700,23 @@
   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
   "core_conclusion": "",
   "ts": "2026-12-29T20:07:47+08:00"
+ },
+ {
+  "id": "7a6ee24f48e2330f",
+  "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "core_conclusion": "",
+  "ts": "2026-12-30T04:18:00+08:00"
+ },
+ {
+  "id": "7ea9518893063b01",
+  "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+  "core_conclusion": "",
+  "ts": "2026-12-30T04:18:00+08:00"
+ },
+ {
+  "id": "86f269b228d8f325",
+  "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+  "core_conclusion": "",
+  "ts": "2026-12-30T04:18:00+08:00"
  }
 ]
